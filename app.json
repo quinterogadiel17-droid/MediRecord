@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "MediRecord",
+    "slug": "medirecord",
+    "scheme": "medirecord",
+    "version": "0.1.0",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "co.medirecord.mobile",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-notifications",
+      "./plugins/withWindowsCmake"
+    ],
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png"
+  }
+}
