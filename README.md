@@ -4,7 +4,7 @@ MediRecord reúne en un dispositivo el perfil personal, medicamentos, tratamient
 
 ## Instalar el APK
 
-[Descargar MediRecord 0.1.0 para Android](entregables/MediRecord-0.1.0-Android.apk). Compilación de prueba autónoma para ARM64 y x86-64, Android 7.0 o superior. Abrir el archivo en el teléfono y conceder el permiso de instalación desde esa fuente si Android lo solicita. El APK inicia con una base vacía y lleva su paquete de JavaScript incorporado. Usa una firma de desarrollo para pruebas internas. Para publicar, generar un AAB con una clave de distribución propia.
+[Descargar MediRecord 0.1.0 para Android](entregables/MediRecord-0.2.0-Android.apk). Compilación de prueba autónoma para ARM64 y x86-64, Android 7.0 o superior. Abrir el archivo en el teléfono y conceder el permiso de instalación desde esa fuente si Android lo solicita. El APK inicia con una base vacía y lleva su paquete de JavaScript incorporado. Usa una firma de desarrollo para pruebas internas. Para publicar, generar un AAB con una clave de distribución propia.
 
 SHA-256: `5eb79d73afda78da42ba0febd5ec05e18f3f3540f2a1df701ca503b8eee9733c`.
 
